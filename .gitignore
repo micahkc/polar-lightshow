@@ -1,0 +1,12 @@
+.venv/
+node_modules/
+web/dist/
+data/
+__pycache__/
+*.pyc
+.env
+SantasWorkshop-windows.zip
+build/
+
+# personal machine setup, not part of the app
+server/surface-wifi-fix.sh
